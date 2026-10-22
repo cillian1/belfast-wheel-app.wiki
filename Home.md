@@ -1,12 +1,19 @@
-# Welcome to the Belfast Wheel Wiki!
+# Welcome to the Belfast Wheel!
 
-This wiki is for the players and developers of the Belfast Wheel game.
+This wiki is for the players and the team behind the Belfast Wheel, a web game for a group of friends on a trip to Belfast.
 
 ## For Players
 
-- [[How-to-Play]]
-- [[Prizes-and-Odds]]
+*   [[How to Play]]
+*   [[The Wheel and its Prizes]]
+*   [[Bonus Rounds]]
+*   [[Phelan's Belfast Experience]]
+*   [[The Wallet]]
+*   [[Live Watch]]
+*   [[FAQ]]
 
-## For Developers
+## For the Team
 
-- [[Developer-Notes]]
+*   [[Code Layout]]
+*   [[Updates and Releases]]
+*   [[The Bots]]
