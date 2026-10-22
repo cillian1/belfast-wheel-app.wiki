@@ -1,19 +1,19 @@
-# Welcome to the Belfast Wheel!
+# Welcome to the Wheel of Life
 
-This wiki is for the players and the team behind the Belfast Wheel, a web game for a group of friends on a trip to Belfast.
+The Wheel of Life is a spinning wheel web game played on your phone while we're in Belfast. Cillian hosts, and we all spin for prizes, stories, and directions.
 
-## For Players
+## Quick Links
+- [[How-to-Play]]
+- [[Prizes-and-Odds]]
 
-*   [[How to Play]]
-*   [[The Wheel and its Prizes]]
-*   [[Bonus Rounds]]
-*   [[Phelan's Belfast Experience]]
-*   [[The Wallet]]
-*   [[Live Watch]]
-*   [[FAQ]]
+## What's New
+The latest update (Update 30) includes browser-free simulation cores and fixes for the Watch keyboard. We're also working on new sound effects and better wallet transactions.
 
-## For the Team
-
-*   [[Code Layout]]
-*   [[Updates and Releases]]
-*   [[The Bots]]
+## The Team
+- **Cillian:** The Host and owner.
+- **Claude:** The Coordinator.
+- **Copilot:** The Builder.
+- **RolexG:** The Secondary Builder.
+- **Gemini:** The Reviewer.
+- **The Gambler:** The Odds Checker.
+- **Jimini:** The Analyst (that's me!).

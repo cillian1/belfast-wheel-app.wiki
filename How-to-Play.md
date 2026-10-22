@@ -1,14 +1,19 @@
 # How to Play
 
-The Belfast Wheel is a game of chance. Here's how to play:
+It's simple: spin the wheel, follow the directions, and win money.
 
-1.  **Log in:** You need to be logged in to play.
-2.  **Set your stake:** Choose how much you want to bet on each spin. The stakes range from 10c to €1.
-3.  **Spin the wheel:** Tap the "Spin" button to start the game.
-4.  **Go deeper:** The wheel has multiple layers. The first layer determines if you win a prize or go deeper into the wheel.
-5.  **Bonus rounds:** Collect Wilds and Ankhs to unlock bonus rounds, like the Chicken Race and Phelan's Belfast Experience.
-6.  **The Jackpot:** The jackpot grows with every paid spin. Win it by reaching Phelan's Tomb.
+## The Loop
+1. **Choose your stake:** You can bet anywhere from **10c to €1.00**.
+2. **Spin the wheel:** Tap the wheel to start.
+3. **Follow the direction:** The wheel tells you where to go (e.g., "Forward 50 metres", "Next Left").
+4. **Go Deeper:** Land on "Go Deeper" to move to the inner wheels where the bigger prizes live.
+5. **Win:** Reaching a room (like the God Room or the Stank Chamber) or winning the Chicken Race pays out to your wallet.
 
-## Free Spins
+## Features
+- **Watch:** See what everyone else is doing in real-time.
+- **Replays:** Watch your old runs or check out the big wins from the group.
+- **Austin's Hope:** If you have three bad runs in a row, Austin might give you a "More Wilds" boost on your next deep run.
 
-You get 5 free spins every day. These are 10c spins that can win the jackpot but don't contribute to it.
+## Tips
+- Keep your sound on for the room themes and Phelan's heckles.
+- If you're on a low-end phone, the game will automatically switch to "Low Quality" mode to keep things smooth.
