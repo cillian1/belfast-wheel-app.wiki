@@ -1,23 +1,26 @@
 # Prizes and Odds
 
-The Wheel of Life is designed to be fair and fun for everyone on the trip.
+The Belfast Wheel is designed to be fair, with a very high payback rate.
 
-## Stakes
-You can play with the following stakes (in cents):
-**10, 20, 30, 40, 50, 60, 70, 80, 90, 100**
+## The Math
+- **House Edge:** ~0.5%
+- **Payback Rate:** ~99.5%
+- **RNG:** All spins are determined by a cryptographically secure random number generator (except for "cosmetic" animations).
 
-## The Bingo Balls (Stank Chamber)
-When you reach the Stank Chamber, you'll draw from a pool of 50 bingo balls:
-- **25 balls:** €10 prize
-- **10 balls:** €20 prize
-- **10 balls:** €50 prize
-- **4 balls:** €100 prize
-- **1 ball:** Phelan's Heart (**€500** jackpot!)
+## The Prize Pool
+When you enter a prize-winning state (like the bingo ball drop), the following prizes are available:
 
-## Odds and Payouts
-- **Average Payout (EV):** 16.24 per spin (based on the current configuration).
-- **House Edge:** 0.995 (The game is tuned for maximum fun with a very thin margin).
-- **Ultra Bonus:** Landing three Wilds (Gold/Cleopatra) on the inner wheels.
-- **Bonus Round:** Landing three Bonus symbols (Purple/Ankh) on the inner wheels.
+| Prize | Frequency (Balls) | Color Code |
+|-------|-------------------|------------|
+| **€10** | 25 | Blue |
+| **€20** | 10 | Green |
+| **€50** | 10 | Red |
+| **€100** | 4 | Purple |
+| **€500** | 1 (Phelan's Heart) | Gold |
 
-The God slice on the inner wheels is your best friend—it helps you reach the room you've been aiming for!
+## Room Probabilities
+Reaching a special room depends on landing Wild or Bonus slices on consecutive inner wheels:
+- **Ultra Bonus (3 Wilds):** ~1.2% chance per run.
+- **Bonus Round (3 Bonuses):** ~2.7% chance per run.
+
+Each inner wheel is roughly **15% Wild** and **20% Bonus**.

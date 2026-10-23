@@ -1,19 +1,28 @@
 # How to Play
 
-It's simple: spin the wheel, follow the directions, and win money.
+The Belfast Wheel is a game of exploration and chance. You spin the wheel to determine your next move in the city.
 
-## The Loop
-1. **Choose your stake:** You can bet anywhere from **10c to €1.00**.
-2. **Spin the wheel:** Tap the wheel to start.
-3. **Follow the direction:** The wheel tells you where to go (e.g., "Forward 50 metres", "Next Left").
-4. **Go Deeper:** Land on "Go Deeper" to move to the inner wheels where the bigger prizes live.
-5. **Win:** Reaching a room (like the God Room or the Stank Chamber) or winning the Chicken Race pays out to your wallet.
+## The Basics
+- **Stakes:** You can bet between **10c and €1** (100 credits) per spin.
+- **Moves:** The wheel tells you where to go:
+    - **Forward / Left / Right / Back:** Walk a specific distance (in metres).
+    - **Next Left / Next Right:** Take the very next turn you see.
+    - **Ask a Local:** Stop someone and ask where they would go!
+    - **Into that Building:** Go into the nearest open building for 5 minutes.
 
-## Features
-- **Watch:** See what everyone else is doing in real-time.
-- **Replays:** Watch your old runs or check out the big wins from the group.
-- **Austin's Hope:** If you have three bad runs in a row, Austin might give you a "More Wilds" boost on your next deep run.
+## Going Deeper
+Some slices say **GO DEEPER**. This takes you to an inner wheel with better odds and more special slices. There are up to **4 inner wheels** normally, with a hidden **5th wheel** for the truly lucky.
 
-## Tips
-- Keep your sound on for the room themes and Phelan's heckles.
-- If you're on a low-end phone, the game will automatically switch to "Low Quality" mode to keep things smooth.
+## Special Slices
+- **Wild (Gold):** Marked with Cleopatra. Collect three across different wheels to enter a special room.
+- **Bonus (Purple):** Marked with an Ankh. Collect three to trigger a bonus round.
+- **God Slice:** Found on the innermost wheels. It decides your fate if you have a mix of Wilds and Bonuses.
+
+## Rooms and Bonus Rounds
+- **Ultra Bonus:** Triggered by 3 Wilds.
+- **Bonus Round:** Triggered by 3 Bonus slices.
+- **Chicken Race:** A special event where you race for prizes.
+- **Stank Chamber:** A room full of "Message Phelan" and other challenges.
+
+## Watch and Replays
+Every run is saved! You can watch your own [[Replays]] or use the **Watch** tab to see what other players are doing live in the city.
